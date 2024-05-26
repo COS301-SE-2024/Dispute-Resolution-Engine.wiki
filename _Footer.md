@@ -1,1 +1,1 @@
-Documentation compiles by: Sebastian Guimaraens, Kivashin Naidoo, Michael Horwitz, Vincent Feistel, Caelan Hill
+Documentation compiled by: Sebastian Guimaraens, Kivashin Naidoo, Michael Horwitz, Vincent Feistel, Caelan Hill
